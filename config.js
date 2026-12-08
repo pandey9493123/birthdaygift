@@ -32,5 +32,4 @@ window.CONFIG = {
     { src: "assets/photos/7.jpg", cap: "Side by side, whatever comes." },
     { src: "assets/photos/8.jpg", cap: "When it's heavy, I'll carry it with you." }
   ],
-  credit: "Piggyback artwork by Ankit Verma. Doraemon characters © Fujiko-Pro."
 };
