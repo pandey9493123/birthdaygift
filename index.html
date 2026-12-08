@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Gayatri's Little Universe</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;1,9..144,400&family=Caveat:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<canvas id="bg" aria-hidden="true"></canvas><canvas id="fx" aria-hidden="true"></canvas>
+<main>
+<section class="scene on" id="enter"><h1 id="t1"></h1><p id="bd" class="sub"></p><button class="btn" id="goEnter">Enter your universe</button></section>
+<section class="scene" id="promise"><h2 id="pt"></h2><p id="pp"></p><p id="pq" class="sub"></p><button class="btn" id="goPromise"></button></section>
+<section class="scene" id="world"><p class="hint" id="wh">Move through the stars. Pop the hearts. Tap a memory.</p><div id="polas"></div><button class="btn small" id="goEnv">Open the envelope</button></section>
+<section class="scene" id="envS"><p class="hint">A letter is waiting for you. Tap the envelope.</p>
+ <button id="env" aria-label="Open the envelope"><i class="eb"></i><i class="lt"></i><i class="ef"></i><i class="fl"></i><i class="seal">♥</i></button></section>
+<section class="scene" id="giftS"><p class="hint" id="gh">One more thing. Tap your gift.</p>
+ <div id="stage"><button id="box" aria-label="Open the gift"><i class="lid"></i><i class="bb"></i></button>
+ <div id="cake" hidden><div class="candles"></div><i class="t3"></i><i class="t2"></i><i class="t1"></i></div></div>
+ <button class="btn small" id="micBtn" hidden>Blow with your mic</button>
+ <button class="btn small" id="goFin" hidden>See what's next</button></section>
+<section class="scene" id="finale"><h2 id="fm"></h2><div id="coll"></div>
+ <div class="row"><button class="btn small" id="reread">Reread my letter</button><button class="btn small" id="replay">Replay</button></div><p class="credit" id="cr"></p></section>
+</main>
+<div id="paper" hidden><div class="sheet" tabindex="0"><h3 id="lg"></h3><div id="ll"></div><p id="lc"></p><p id="ls" class="sig"></p><img id="lh" alt=""><p id="la"></p><button class="btn small" id="paperGo">Open your gift</button></div></div>
+<div id="lb" hidden><img alt=""><p></p></div>
+<div id="ctl"><button id="mute" aria-label="Mute">♪</button><input id="vol" type="range" min="0" max="1" step=".05" value=".6" aria-label="Volume"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="config.js"></script><script src="app.js"></script>
+</body></html>
